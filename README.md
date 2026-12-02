@@ -2,7 +2,7 @@
 - 👀 I’m interested in prgramming(who would've thought...) and music
 - 🌱 I’m currently learning Python
 - 💞️ I’m looking to collaborate on smth idn
-- 📫 How to reach me: sayori228@gmail.com
+- 📫 How to reach me: sayori228822@gmail.com
 - 😄 Pronouns: he/him
 
 
